@@ -1,3 +1,4 @@
+# Kitchen Perfumery — writes the entry text to /output.
 import os
 
 TEXT = """makes about 30g, one small spray bottle
